@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://driftengine.dev">
-    <img src="https://driftengine.dev/mark.svg" width="76" height="76" alt="" />
-  </a>
+  <a href="https://driftengine.dev"><img src="https://raw.githubusercontent.com/drftrun/driftengine/main/docs/images/readme/hero.webp" alt="DriftEngine, the WebGPU game engine for the web" width="100%"></a>
 </p>
 
 <h1 align="center">Drift Technologies</h1>
@@ -9,76 +7,62 @@
 <p align="center">A 3D engine for the browser, and the games and tools that run on it.</p>
 
 <p align="center">
-  <a href="https://driftengine.dev">driftengine.dev</a> ·
-  <a href="https://github.com/drftrun/driftengine">source</a> ·
-  <a href="https://www.npmjs.com/org/driftengine">npm</a> ·
-  <a href="https://script.driftengine.dev">DriftScript</a>
-</p>
-
-<p align="center">
-  <a href="https://driftengine.dev">
-    <img src="https://raw.githubusercontent.com/drftrun/.github/main/profile/images/sponza-night.jpg" width="880" alt="The Sponza atrium at night, lit by braziers and hanging candles, drawn by DriftEngine." />
-  </a>
+  <b><a href="https://driftengine.dev">Website</a></b> &nbsp;·&nbsp;
+  <b><a href="https://driftengine.dev/docs">Docs</a></b> &nbsp;·&nbsp;
+  <b><a href="https://studio.driftengine.dev">Studio</a></b> &nbsp;·&nbsp;
+  <b><a href="https://script.driftengine.dev">DriftScript</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.npmjs.com/org/driftengine">npm</a></b> &nbsp;·&nbsp;
+  <b><a href="https://discord.gg/UrHMg4pAT6">Discord</a></b>
 </p>
 
 ## DriftEngine
 
-**A 3D engine for the browser, in strict TypeScript, on WebGPU with a WebGL2 fallback.**
+**A 3D game engine in strict TypeScript, on WebGPU, with WebGL2 wherever a browser has no usable device.** One build runs in a browser tab and as an installed application for Linux, Windows, macOS and Android.
 
-The loop, the physics, the audio and the input ship with the renderer, and so do animation,
-Gaussian splats, networking and a scripting language for a game's rules. The same build also
-installs as a desktop or mobile application, so a product can ship in a tab and in a store without
-a second version of it to keep in step.
+```sh
+npm create @driftengine@latest my-game
+```
 
-The simulation advances in fixed steps and the random sequence is frozen across versions, so the
-same inputs produce the same session on any machine, this year or next. Shared replays, verified
-times and spectating follow from that rather than being fitted afterwards.
+Or ask a coding agent for a game. A new project comes with what an agent has to know about the engine, and with the tools to run the game and look at what it made.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/drftrun/.github/main/profile/images/sponza-noon.jpg" width="436" alt="Noon down the Sponza atrium's nave." />
-  <img src="https://raw.githubusercontent.com/drftrun/.github/main/profile/images/showroom.jpg" width="436" alt="A car on a turntable in a lit showroom." />
-  <br />
-  <img src="https://raw.githubusercontent.com/drftrun/.github/main/profile/images/city-dusk.jpg" width="436" alt="Towers at dusk, every window lit, drawn by the GPU-driven pipeline." />
-  <img src="https://raw.githubusercontent.com/drftrun/.github/main/profile/images/storm-sea.jpg" width="436" alt="A lighthouse in a storm at sea, its beam through the rain." />
-</p>
+- **Light, air and water.** Thousands of lamps, light that bounces, weather, and scenes of a million objects.
+- **People.** They walk stairs, hold rails, climb, fall and speak, with hair and clothes that move.
+- **The same run, every time.** Fixed steps and a random sequence that never changes between versions, so a replay is a replay and two players see one game.
+- **The work around the code.** `npx driftengine` turns models into files that load fast, lights a level on your own computer, and photographs, measures and checks a running game.
 
-It is open source under Apache-2.0 and published to npm. **[driftengine.dev](https://driftengine.dev)**
-has the manual, the API reference, every example running in its page and the release history, and
-the source is at **[drftrun/driftengine](https://github.com/drftrun/driftengine)**.
+It is open source under Apache-2.0: [the source](https://github.com/drftrun/driftengine), and [what is new](https://github.com/drftrun/driftengine/releases).
+
+## DriftEngine Studio
+
+**[Make a 3D game in a browser tab](https://studio.driftengine.dev)**, with an agent or by hand, and play what others made. Nothing to install. The same editor runs on your own computer with `npx @driftengine/editor@latest my-game`.
 
 ## DriftScript
 
-**A strict, hot-reloadable language for behaviour that has to keep running.**
+**A strict language for a game's rules, changed while the game runs.** It compiles to JavaScript modules, checks its effects, and keeps state alive across a reload. It fits any engine that ships without a language of its own. [Guide and playground](https://script.driftengine.dev), [source](https://github.com/drftrun/driftscript), [VS Code extension](https://marketplace.visualstudio.com/items?itemName=DriftTech.driftscript-vscode).
 
-It compiles to JavaScript modules, checks its effects, and keeps state alive across a reload, so a
-rule can change while the game runs. DriftEngine games keep their rules in it, and it fits any engine
-that ships without a language of its own. **[script.driftengine.dev](https://script.driftengine.dev)**
-has the guide and a playground, the source is at
-**[drftrun/driftscript](https://github.com/drftrun/driftscript)**, and the
-[VS Code extension](https://marketplace.visualstudio.com/items?itemName=DriftTech.driftscript-vscode)
-takes its diagnostics, completion and hover from the same compiler.
+## Made with it
 
-## Built on it
+<p align="center">
+  <a href="https://open3.driftengine.dev"><img src="https://raw.githubusercontent.com/drftrun/driftengine/main/docs/images/readme/open3.webp" alt="OPEN3: a kick lands in a burst of light" width="100%"></a><br>
+  <b><a href="https://open3.driftengine.dev">OPEN3</a></b>, a free 3D fighting game in a browser tab. In beta.
+</p>
 
-Three products on one runtime, and no two of them alike.
+<p align="center">
+  <a href="https://studio.driftengine.dev/g/the-ninth-grave"><img src="https://raw.githubusercontent.com/drftrun/driftengine/main/docs/images/readme/grave.webp" alt="The Ninth Grave: a hall of painted columns, lit by fires and one beam of daylight" width="100%"></a><br>
+  <b><a href="https://studio.driftengine.dev/g/the-ninth-grave">The Ninth Grave</a></b>, an adventure of exact jumps, old places and worse company.
+</p>
 
-- **[Driftways](https://play.driftways.app)** · The world is reborn every morning. Run it before
-  it's gone. A daily-seeded 3D movement game that lives in the browser, in early access now.
-- **[BACKROOMS](https://d4r.io)** · An indoor survival game, lit entirely by what you carry and what
-  you find.
-- **[Drift Cut](https://driftcut.app)** · Drop in a 3D model and a track. Drift Cut cuts a camera edit
-  to the beat and exports it vertical, entirely in your browser.
+- **[Driftways](https://play.driftways.app)**, a movement game whose world is new every morning. In early access.
+- **[BACKROOMS](https://d4r.io)**, an indoor survival game, lit only by what you carry and what you find.
+- **[Orbfall](https://orbfall.driftengine.dev)**, a small game that a coding agent built from one prompt. [Its source](https://github.com/drftrun/orbfall) is open.
+- **[Drift Cut](https://driftcut.app)** turns a 3D model and a song into a video, cut to the beat, in your browser.
+- **[ExpoCore](https://expocore.live)** guides the visitors of a fair from stand to stand on a 3D map, offline too.
+- **[DriftEdit](https://driftedit.app)** is a free video editor in your browser, with AI models that run on your own device.
 
-DriftEngine and DriftScript are our public repositories. The games, Drift Cut, the sites, the design
-system they share and the Driftways backend are private.
+More is on the [showcase](https://driftengine.dev/showcase).
 
 ## Contact
 
 Drift Technologies, Italy · [info@driftengine.dev](mailto:info@driftengine.dev)
 
-[Terms](https://driftways.app/legal/terms) ·
-[Privacy](https://driftways.app/legal/privacy) ·
-[Cookies](https://driftways.app/legal/cookies)
-
-<sub>The Sponza atrium is from the Intel Sample Library (Frank Meinl and Anton Kaplanyan, 2022), with
-the Sponza Addon Package Crew's packs. The other scenes are the engine's own demos.</sub>
+[Terms](https://driftways.app/legal/terms) · [Privacy](https://driftways.app/legal/privacy) · [Cookies](https://driftways.app/legal/cookies)
